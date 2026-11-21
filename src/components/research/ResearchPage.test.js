@@ -35,8 +35,8 @@ test("research page renders all requested sections from the real dataset", () =>
 test("research card opens the research route in a new tab", () => {
 	const project = projects.find((entry) => entry.id === "bb(n)-short-programs-complexicity-research");
 	assert.ok(project);
-	assert.equal(project.liveUrl, "https://homepage-jahphet.vercel.app/#/bfbbn-page");
+	assert.equal(project.liveUrl, "#/bfbbn-page");
 	const markup = renderToStaticMarkup(React.createElement(ProjectLinks, { project }));
-	assert.match(markup, /target="_blank"/);
+	assert.match(markup, /href="#\/bfbbn-page" target="_blank"/);
 	assert.match(markup, /rel="noopener noreferrer"/);
 });

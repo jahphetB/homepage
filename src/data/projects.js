@@ -45,7 +45,8 @@ export const projects = [
       alt: "An interactive digital map for navigating CofI's campus",
     },
     repositoryUrl: "https://github.com/jahphetB/BrainF_busy_beaver-simulator",
-    liveUrl: "https://homepage-jahphet.vercel.app/#/bfbbn-page",
+    // Same-origin hash route survives portfolio domain changes and still opens in a new tab.
+    liveUrl: "#/bfbbn-page",
   },
 
   {
