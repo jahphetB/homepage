@@ -1,4 +1,4 @@
-import contactImage from "../../../assets/images/Yaphet_Bashahider.jpg";
+import contactImage from "../../../assets/images/Yaphet_Bashahider-contact.webp";
 import "../../styles/contact/ContactPortrait.css";
 
 export default function ContactPortrait() {

@@ -3,8 +3,8 @@
   /* Portrait controls. */
   /* Inner spacing of contact image; increase to add room around its contents. */
   --contact-image-padding: clamp(1.5rem, 3vw, 3rem);
-  /* Background color of contact image; choose another CSS color. */
-  --contact-image-background: #e5e3df;
+  /* Keep the transparent portrait on the same background as the contact section. */
+  --contact-image-background: var(--contact-background);
   /* Width cap for contact image; increase to allow wider content. */
   --contact-image-max-width: 28rem;
   /* Inner spacing of contact image mobile; increase to add room around its contents. */
