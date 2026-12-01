@@ -5,6 +5,9 @@ import weatherAppScreenshot from "../../assets/images/weather-app-screenshot.png
 import memoryCardGameScreenshot from "../../assets/images/memory-card-screenshot.png";
 import wayfinderScreenshot from "../../assets/images/way-finder-screenshot.png";
 import BrainfuckResearchScreenshot from "../../assets/images/ResearchResult-img.png";
+import CloudStorageScreenshot from "../../assets/images/cloud-storage-screenshot.png";
+import MusicInventoryScreenshot from "../../assets/images/music-inventory-screenshot.png";
+
 
 
 const placeholderDescription = "Short description of the project. Just a couple sentences will do.";
@@ -47,6 +50,34 @@ export const projects = [
     repositoryUrl: "https://github.com/jahphetB/BrainF_busy_beaver-simulator",
     // Same-origin hash route survives portfolio domain changes and still opens in a new tab.
     liveUrl: "#/bfbbn-page",
+  },
+
+  {
+    id: "cloud-storage",
+    title: "Cloud Storage",
+    description: "Upload, organize, preview, and download personal files. Share individual files or folders through expiring, read-only links.",
+    categories: ["personal"],
+    techStack: ["JavaScript", "Express", "EJS", "Prisma", "Cloudflare Workers", "Cloudflare D1", "Cloudflare R2"],
+    screenshot: {
+      src: CloudStorageScreenshot,
+      alt: "Cloud Storage dashboard with My files and My folders shortcuts",
+    },
+    repositoryUrl: "https://github.com/jahphetB/File-Uploader",
+    liveUrl: "https://cloud-storage.jahphet.workers.dev/",
+  },
+
+  {
+    id: "music-inventory",
+    title: "Studio Inventory",
+    description: "Browse a musical instrument catalog by family and category. Administrators can manage collections, instrument details, prices, and stock.",
+    categories: ["personal"],
+    techStack: ["JavaScript", "Express", "EJS", "PostgreSQL (Neon)", "Cloudflare Workers", "Cloudflare Hyperdrive"],
+    screenshot: {
+      src: MusicInventoryScreenshot,
+      alt: "Studio Inventory dashboard showing five musical instrument families",
+    },
+    repositoryUrl: "https://github.com/jahphetB/Inventory-application",
+    liveUrl: "https://inventory-application.jahphet.workers.dev/",
   },
 
   {

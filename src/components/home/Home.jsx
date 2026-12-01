@@ -1,6 +1,6 @@
 import { useRef } from "react";
-import leftHandImage from "../../../assets/images/Iridescent-Glass-Hand-on-White-left.png";
-import rightHandImage from "../../../assets/images/Neon-Iridescent-Glass-Hand.png";
+import leftHandImage from "../../../assets/images/Iridescent-Glass-Hand-on-White-left.jpg";
+import rightHandImage from "../../../assets/images/Neon-Iridescent-Glass-Hand.jpg";
 import "../../styles/home/Home.css";
 import HomeHeroText from "./HomeHeroText";
 
