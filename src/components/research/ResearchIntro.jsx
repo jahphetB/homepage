@@ -1,4 +1,4 @@
-import { getSummaryRows, RESEARCH_PAPER, RESEARCH_SOURCE } from "../../data/research/researchData";
+import { getSummaryRows, RESEARCH_SOURCE } from "../../data/research/researchData";
 import "../../styles/research/ResearchIntro.css";
 
 export default function ResearchIntro() {
@@ -12,7 +12,6 @@ export default function ResearchIntro() {
 				<p className="research-intro__goal">How much can a few commands do—and how much of what we observe depends on the interpreter and the cutoff? This study exhaustively enumerates short programs under explicit semantics, preserves uncertain cases, and publishes the resulting evidence.</p>
 				<div className="research-intro__actions">
 					<button className="research-intro__action research-intro__action--primary" type="button" onClick={() => document.getElementById("research-dashboard")?.scrollIntoView({ behavior: "smooth" })}>Explore the data</button>
-					<a className="research-intro__action" href={RESEARCH_PAPER} target="_blank" rel="noopener noreferrer">Read the paper</a>
 					<a className="research-intro__action" href={RESEARCH_SOURCE} target="_blank" rel="noopener noreferrer">Source on GitHub</a>
 				</div>
 			</div>
