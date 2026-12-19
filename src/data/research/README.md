@@ -1,6 +1,11 @@
-# Research data snapshot
+# Sources for the Brainfuck research page
 
-The research page uses published files from [BrainF_busy_beaver-simulator](https://github.com/jahphetB/BrainF_busy_beaver-simulator) at commit `ac2d7aac21fb49218764cc8022e03b504b947735` (analysis version `v1`). These are copied data, not hand-entered chart values.
+The [dashboard and simulator](https://yaphet-bashahider.vercel.app/#/bfbbn-page)
+use analysis version `v1` and test examples from the
+[research repository at ac2d7aa](https://github.com/jahphetB/BrainF_busy_beaver-simulator/tree/ac2d7aac21fb49218764cc8022e03b504b947735).
+`RESEARCH_COMMIT` in `researchData.js` pins the two compressed downloads to
+that revision. The paper has a separate revision because its text can change
+without changing any measurements.
 
 | Local file | Upstream file |
 | --- | --- |
@@ -8,8 +13,20 @@ The research page uses published files from [BrainF_busy_beaver-simulator](https
 | `runtime-output.csv` | `data/analysis/v1/runtime-output.csv` |
 | `witnesses.json` | `data/analysis/v1/witnesses.json` |
 | `semantics.json` | `tests/fixtures/semantics.json` |
-| `public/research/brainfuck-productivity.pdf` | `paper/brainfuck-productivity.pdf` |
 
-The live dashboard filters these static files. Raw compressed per-program datasets stay in the research repository and are linked from the page. To update the page, copy the new versioned artifacts, update `RESEARCH_COMMIT` in `researchData.js`, review any changed field semantics, then run `npm test` and `npm run build`. Do not replace unresolved classifications with inferred results.
+The first three files supply the charts and example programs. Files in the
+table are relative to this directory. The [paper served by the site](../../../public/research/brainfuck-productivity.pdf)
+matches [the revised manuscript’s PDF](https://github.com/jahphetB/BrainF_busy_beaver-simulator/blob/861c6bd2eaefa35588b69c359b308cab4298e86e/paper/brainfuck-productivity.pdf).
 
-The browser simulator is a separate, capped implementation in `src/features/research/brainfuckMachine.js`. Its tests consume the same hand-derived fixture cases as the Python interpreter. Browser-only resource stops must remain labeled unresolved.
+## Comparing the simulator with the study
+
+The [browser interpreter](../../features/research/brainfuckMachine.js) uses
+8-bit cells even when the dashboard shows 4-bit results. Selecting a program
+loads its commands into the simulator with the current input and step limit.
+The study uses empty input. Browser limits on tape and output can stop a run
+earlier. A resource stop leaves termination undecided.
+
+Run `npm test` from the portfolio root to check the interpreter against the
+shared Python examples in `semantics.json`. Run `npm run build` to include the
+data and paper in the static site. When updating the study data, check the
+upstream fields and pin the corresponding dataset revision in `researchData.js`.

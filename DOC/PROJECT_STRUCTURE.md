@@ -5,6 +5,7 @@ The app uses hash routes, so direct links and refresh work on static hosting:
 - `#/home` (also the default): navigation, animated image section, six project previews,
   a portfolio link, and Contact at the bottom.
 - `#/portfolio`: the complete collection, with filters and pagination.
+- `#/bfbbn-page` opens the Brainfuck study. The [data guide](../src/data/research/README.md) lists the source files for the charts and simulator tests.
 - `#/about`: a short introduction about Yaphet.
 - `#/contact`: the contact content on its own route.
 
@@ -21,6 +22,7 @@ CSS custom properties.
 | Home | `src/components/home/` | `src/styles/home/` | Hero and six-project preview |
 | Portfolio | `src/components/portfolio/` | `src/styles/portfolio/` | Cards, filters, pagination |
 | Contact | `src/components/contact/` | `src/styles/contact/` | Contact content and social links |
+| Research | `src/components/research/` | `src/styles/research/` | Study findings, dashboard, simulator and downloads |
 | About | `src/components/about/` | `src/styles/about/` | About page |
 | Unused | `src/components/unused/` | `src/styles/unused/` | Retained Education files; not rendered |
 

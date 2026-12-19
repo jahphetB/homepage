@@ -8,13 +8,14 @@ A personal space for the projects I design and build. The site brings together a
 - A responsive home page with an animated, interactive design-and-development hero.
 - Six featured project cards on Home and a full portfolio with category filters, pagination, screenshots, tech stacks, and links to source code and live demos.
 - Separate About and Contact pages, plus contact information at the bottom of Home.
+- [Brainfuck research](https://yaphet-bashahider.vercel.app/#/bfbbn-page) with interactive charts, an 8-bit simulator and the [research data guide](src/data/research/README.md).
 - Shared navigation, footer, and a back-to-top button.
 
 The portfolio currently includes a few placeholder cards reserved for future work.
 
 ## Built with
 
-React, JavaScript, Vite, and CSS. The app uses hash-based client-side routes (`#/home`, `#/portfolio`, `#/about`, and `#/contact`) so those pages can be opened directly on static hosting.
+React, JavaScript, Vite, and CSS. The app uses hash-based client-side routes (`#/home`, `#/portfolio`, `#/about`, `#/contact` and `#/bfbbn-page`) so those pages can be opened directly on static hosting.
 
 ## Run locally
 

@@ -12,8 +12,8 @@ environment variables, or Vercel-specific runtime are required for the current a
 4. Confirm **Build Command** is `npm run build` and **Output Directory** is `dist`.
 5. Deploy, then open the assigned Vercel URL.
 
-The app uses hash routes (`/#/home`, `/#/portfolio`, `/#/about`, and
-`/#/contact`). Their path before `#` is always `/`, so a SPA rewrite is not
+The app uses hash routes (`/#/home`, `/#/portfolio`, `/#/about`, `/#/contact` and
+`/#/bfbbn-page`). Their path before `#` is always `/`, so a SPA rewrite is not
 needed for the current navigation. Revisit routing configuration if the app
 later switches to clean URLs such as `/portfolio`.
 
@@ -22,6 +22,7 @@ later switches to clean URLs such as `/portfolio`.
 - Load the root URL and each hash route directly, including after a refresh.
 - On Portfolio, confirm the initial result is nine projects and test the filter
   and page-size selector.
+- On the research page, check the charts, simulator, PDF and dataset links.
 - Check images, fonts, project links, contact links, and mobile layout.
 - Confirm Vercel reports a successful production build for the latest `main` commit.
 
