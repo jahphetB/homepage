@@ -100,7 +100,7 @@ export const factEntries = [
 		description: "I have played every annual FIFA/EA Sports FC soccer game release since 2008.",
 		media: { src: new URL("../../assets/images/fifa-collections.jpg", import.meta.url).href, alt: "A collection of FIFA soccer game cases", aspect: "portrait" },
 	},
-	{ id: "wushu", title: "Martial arts", description: "I hold a blue belt in Wushu martial arts." },
+	{ id: "wushu", title: "Martial arts", description: "I hold a blue (Tiger) belt in Wushu martial arts." },
 	{
 		id: "zera-yacob",
 		title: "Zera Yacob is a mentor",
