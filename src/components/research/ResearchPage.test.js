@@ -26,10 +26,11 @@ test("research page renders all requested sections from the real dataset", () =>
 		assert.match(markup, new RegExp(`id="${section}"`));
 	}
 	assert.match(markup, /Computational Limits of Short Programs/);
-	assert.match(markup, /maximum observed halted steps at length 6/);
+	assert.match(markup, /steps in the longest observed six-command run that halted/);
 	assert.match(markup, /View classification counts/);
 	assert.match(markup, /brainfuck-productivity\.pdf/);
-	assert.match(markup, /Published/i);
+	assert.match(markup, /88 six-command programs reached the 4,096-step limit/);
+	assert.doesNotMatch(markup, /Dashboard source snapshot/);
 });
 
 test("research card opens the research route in a new tab", () => {

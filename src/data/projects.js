@@ -39,13 +39,13 @@ export const projects = [
 
   {
     id: "bb(n)-short-programs-complexicity-research",
-    title: "Computational Limits of Short Programs (On going)",
-    description: "From Short Programs to Complex Computation: An Empirical Study of Brainfuck Program Length, Runtime, and Output Productivity",
+    title: "Computational Limits of Short Programs",
+    description: "Explore how short Brainfuck programs use time and memory, compare their output and run examples in the simulator.",
     categories: ["ongoing"],
     techStack: ["Python", "Computational Algorithms", "Data Analysis", "Automated Testing", "Git"],
     screenshot: {
       src: BrainfuckResearchScreenshot,
-      alt: "An interactive digital map for navigating CofI's campus",
+      alt: "Results from the study of short Brainfuck programs",
     },
     repositoryUrl: "https://github.com/jahphetB/BrainF_busy_beaver-simulator",
     // Same-origin hash route survives portfolio domain changes and still opens in a new tab.
